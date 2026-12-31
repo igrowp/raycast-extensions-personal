@@ -1,0 +1,21 @@
+{
+  "name": "raycast-extensions",
+  "private": true,
+  "description": "Personal Raycast extensions monorepo",
+  "license": "MIT",
+  "scripts": {
+    "new": "node scripts/new-extension.mjs",
+    "list": "node scripts/run.mjs list",
+    "dev": "node scripts/run.mjs dev",
+    "build": "node scripts/run.mjs build",
+    "lint": "node scripts/run.mjs lint",
+    "fix-lint": "node scripts/run.mjs lint --fix",
+    "install-ext": "node scripts/run.mjs install"
+  },
+  "devDependencies": {
+    "@raycast/api": "^1.104.20"
+  },
+  "engines": {
+    "node": ">=22.22.2"
+  }
+}
